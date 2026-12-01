@@ -33,49 +33,49 @@
 
 @font-face {
     font-family: "Console Square";
-    src: url("/fonts/console square/ConsoleSquareBeta-Regular.otf") format(opentype);
+    src: url("/fonts/ConsoleSquareBeta-Regular.otf") format(opentype);
 
 }
 
 @font-face {
     font-family: "Console Square";
-    src: url("/fonts/console square/ConsoleSquareBeta-Bold.otf") format(opentype);
+    src: url("/fonts/ConsoleSquareBeta-Bold.otf") format(opentype);
     font-weight: 700;
 }
 
 @font-face {
     font-family: "Console Square";
-    src: url("/fonts/console square/ConsoleSquareBeta-Extrabold.otf") format(opentype);
+    src: url("/fonts/ConsoleSquareBeta-Extrabold.otf") format(opentype);
     font-weight: 800;
 }
 
 @font-face {
     font-family: "Console Square";
-    src: url("/fonts/console square/ConsoleSquareBeta-Black.otf") format(opentype);
+    src: url("/fonts/ConsoleSquareBeta-Black.otf") format(opentype);
     font-weight: 900;
 }
 
 @font-face {
     font-family: "Console Square";
-    src: url("/fonts/console square/ConsoleSquareBeta-Light.otf") format(opentype);
+    src: url("/fonts/ConsoleSquareBeta-Light.otf") format(opentype);
     font-weight: 300;
 }
 
 @font-face {
     font-family: "Console Square";
-    src: url("/fonts/console square/ConsoleSquareBeta-ExtraLight.otf") format(opentype);
+    src: url("/fonts/ConsoleSquareBeta-ExtraLight.otf") format(opentype);
     font-weight: 200;
 }
 
 @font-face {
     font-family: "Console Square";
-    src: url("/fonts/console square/ConsoleSquareBeta-ExtraLight.otf") format(opentype);
+    src: url("/fonts/ConsoleSquareBeta-ExtraLight.otf") format(opentype);
     font-weight: 200;
 }
 
 @font-face {
     font-family: "Console Square";
-    src: url("/fonts/console square/ConsoleSquareBeta-Thin.otf") format(opentype);
+    src: url("/fonts/ConsoleSquareBeta-Thin.otf") format(opentype);
     font-weight: 100;
 }
 
