@@ -1,8 +1,8 @@
 .blog-content {
     padding: 0.25rem;
-    gap: 0.25rem;
+    gap: 0.5rem;
     display: grid;
-    grid-template-columns: 1fr 25%;
+    grid-template-columns: 1fr 20%;
 }
 .category {
     display: flex;
@@ -18,6 +18,7 @@
 }
 .category a:hover {
     background: var(--button-color-hover);
+    color: var(--font-color);
 }
 .blog-post {
     display: flex;
@@ -53,6 +54,7 @@
 
 .rss:hover {
     background: var(--button-color-hover);
+    color: var(--font-color);
 }
 
 .rss img {
@@ -68,6 +70,14 @@
     width: 100%;
     padding: 0.25rem;
     justify-content: center;
+}
+
+.sidebar-m {
+    position: relative;
+}
+
+.navbar {
+    margin-left: -7.6%;
 }
 
 @media (max-width: 780px) {

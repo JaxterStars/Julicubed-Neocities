@@ -1,0 +1,43 @@
+.mblog-content {
+    display: flex;  
+    gap: 8px;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 10px;
+    max-width: 80%;
+    margin: 8px auto;
+}
+
+.post {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.pfp img {
+    width: 80px;
+    height: 80px;
+    border-radius: 4px;
+    max-height: 100%;
+    max-width: 100%;
+    border: 1px solid var(--border-color);
+}
+
+.post-content {
+    background-color: var(--white);
+    border-radius: 4px;
+    flex: 1;
+    align-self: center;
+    border: 1px solid var(--border-color);
+}
+
+.post-content img {
+    max-width: 100%;
+    border: 1px solid var(--border-color);
+}
+
+@media (max-width: 780px) {
+    .mblog-content {
+        max-width: 98%;
+    }
+}

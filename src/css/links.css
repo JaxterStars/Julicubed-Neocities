@@ -16,9 +16,9 @@ h1 {
 }
 .links-content {
     padding: 0.25rem;
-    gap: 0.25rem;
+    gap: 0.5rem;
     display: grid;
-    grid-template-columns: 1fr 25%;
+    grid-template-columns: 1fr 20%;
 }
 .category {
     display: flex;
@@ -35,12 +35,21 @@ h1 {
 
 .category a:hover {
     background: var(--button-color-hover);
+    color: var(--font-color);
 }
 .page {
   display: none;}
   
 .page:target {
   display: block;}
+  
+.sidebar-m {
+    position: relative;
+}
+
+.navbar {
+    margin-left: -7.6%;
+}
 
 @media (max-width: 780px) {
     .links-content {

@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    max-width: 320px;
+}
+
+.topbar {
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,rgb(125,126,125)), color-stop(100%,rgb(14,14,14)));
+    height: 25px;
+    border-bottom: 1px solid black;
+}
+
+.topbar p {
+    margin: 0;
+    line-height: 23px;
+    color: white;
+    padding-left: 4px;
+}
+
+.banner {
+    height: 100px;
+    background-color: rgb(255, 255, 255);
+    background-image: url("/3ds/img/index/splash.jpg");
+}
+
+.navbar {
+    list-style-type: none;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar ul, .navbar li {
+    display: block;
+    float: left;
+    text-align: center;
+    display: block;
+    border: 1px solid black;
+    margin-bottom: 5px;
+}
+
+.navbar a {
+    margin: 0;
+    text-decoration: none;
+    width: 78px;
+    display: block;
+    text-transform: uppercase;
+    background: white;
+}
+
+.main-content {
+    clear: left;
+    
+}
+
+.box {
+    float: left;
+}
+
+.box-content {
+    font-size: small;
+
+}
+
+.status {
+    width: 158px;
+    margin-right: 1px;
+    margin-left: 1px;
+}
+
+.updates {
+    margin-left: 1px;
+    margin-right: 1px;
+    width: 158px;
+}
+
+.art {
+    width: 320px;
+    margin-bottom: 10px;
+}
+
+.art-content img {
+    width: 106px;
+    height: 106px;
+    float: left;
+    display: block;
+}
+
+.art-content a {
+    margin: 0;
+}
+
+.updates-content {
+    overflow: auto;
+    height: 200px;
+}
+
+.updates-content p {
+    margin: 5px;
+}
+
+.title {
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,rgb(125,126,125)), color-stop(100%,rgb(14,14,14)));
+    color: white;
+    padding: 3px;
+    margin: 0;
+    text-transform: uppercase;
+}

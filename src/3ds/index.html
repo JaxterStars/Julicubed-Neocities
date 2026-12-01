@@ -1,0 +1,52 @@
+<head>
+    <meta name="viewport" content="width=320" />
+    <link rel="stylesheet" href="/3ds/css/base.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <p>jaxterstars.neocities.org</p>
+    </div>
+
+    <div class="banner">
+    </div>
+
+    <ul class="navbar">
+        <li id="home"><a href="/">home</a></li>
+        <li><a href="/">about</a></li>
+        <li><a href="/">art</a></li>
+        <li id="navend"><a href="/">blog</a></li>
+    </ul>
+    <div class="main-content">
+
+        <box class="box art">
+            <p class="title">Art</p>
+            <div class="box-content art-content">
+                    {% assign recent_art = collections.art | reverse %}
+                    {% for art in recent_art limit:3 %}
+                    <a href="{{ art.url }}"><img src="/img/art/thumbnails/{{ art.data.thumbnail }}"
+                            loading="lazy" /></a>
+                    {% endfor %}
+                
+            </div>
+        </box>
+
+        <div class="box updates">
+            <p class="title">Status</p>
+            <div class="box-content updates-content">
+                    {% for status in collections.status reversed %}
+                    <span><p>[{{ status.date | niceDate }}]</p> {{ status.templateContent | raw }}</span>
+                    {% endfor %}
+            </div>
+        </div>
+        <div class="box updates">
+            <p class="title">Updates</p>
+            <div class="box-content updates-content">
+                    {% for updates in collections.updates reversed %}
+                    <span><p>[{{ updates.date | niceDate }}]</p> {{ updates.templateContent | raw }}</span>
+                    {% endfor %}
+            </div>
+        </div>
+    </div>
+
+</body>

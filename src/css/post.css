@@ -2,6 +2,20 @@
 h1, p {
     margin: 1rem;
 }
+
+.content {
+    max-width: 39.2rem;
+    margin: auto;
+}
+
+.post-content {
+    position: relative;
+}
+
+.navbar {
+    margin-left: -9%;
+}
+
 .box-content a {
     text-decoration: underline;
 }
@@ -26,5 +40,10 @@ h1, p {
     .post-content {
         padding: unset;
         gap: unset;
+    }
+
+
+    .content {
+        max-width: 100%;
     }
 }

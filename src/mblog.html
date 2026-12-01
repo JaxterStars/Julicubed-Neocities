@@ -1,0 +1,11 @@
+---
+title: Julicubed - mBlog
+layout: /base.njk
+style: /css/mblog.css
+partialsCSS:
+---
+<div class="mblog-content">
+    {% for mblog in collections.mblog reversed %}
+    {% include "../_partials/mblog.njk" %}
+    {% endfor %}
+</div>

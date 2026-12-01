@@ -1,9 +1,18 @@
 .about-content {
     padding: 0.25rem;
-    gap: 0.25rem;
+    gap: 0.5rem;
     display: grid;
-    grid-template-columns: 1fr 25%;
+    grid-template-columns: 1fr 20%;
 }
+
+.sidebar-m {
+    position: relative;
+}
+
+.navbar {
+    margin-left: -7.6%;
+}
+
 .category {
     display: flex;
     flex-wrap: wrap;
@@ -26,6 +35,9 @@
     width: 100%;
     max-width: 5rem;
     image-rendering: auto;
+}
+.media h2 {
+    width: 100%;
 }
 .category a:hover {
     background-color: var(--button-color-hover);

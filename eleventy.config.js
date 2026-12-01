@@ -12,9 +12,12 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("./src/js");
   eleventyConfig.addPassthroughCopy("./src/.well-known");
   eleventyConfig.addPassthroughCopy("./src/apartment");
+  eleventyConfig.addPassthroughCopy("./src/3ds");
+
   // Exclude certain tags from displaying
   eleventyConfig.addFilter("exclude", (arr, exclude) => arr.filter((el) => el !== exclude));
   eleventyConfig.addFilter("limit", (arr, limit) => arr.slice(0, limit));
+  
   eleventyConfig.addCollection("tagList", (collections) => {
     const tags = collections
       .getAll()
@@ -34,6 +37,10 @@ export default function (eleventyConfig) {
   
   eleventyConfig.addCollection("status", function(collectionApi) {
     return collectionApi.getFilteredByGlob("./src/status/*.md");
+  });
+  
+  eleventyConfig.addCollection("mblog", function(collectionApi) {
+    return collectionApi.getFilteredByGlob("./src/mblog/*.md");
   });
 
   eleventyConfig.addCollection("updates", function(collectionApi) {

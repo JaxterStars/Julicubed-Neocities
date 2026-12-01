@@ -21,9 +21,6 @@
 
 </head>
 </body>
-
-<img src="/img/Index/tape.png" class="tape">
-<img src="/img/Index/tape.png" class="tape2">
 <div class="chatroom">
     <div class="chatroom-content">
         <div class="box-title chatroom-title">
@@ -37,66 +34,38 @@
             scrolling="auto"></iframe>
     </div>
 </div>
+
+<div id="ocean"></div>
+
 <div class="wrap">
     <!-- Top Bar -->
-    <header class="top-bar">
+    <header class="box-title">
         <span>jaxterstars.neocities.org</span>
+        <div class="dots"></div>
     </header>
     <!-- Banner -->
     <header class="banner">
-    </header>
-    <!-- Marquee - Mobile -->
-    <div class="text-scroll text-scroll-mobile">
-        <div class="text-scroll-content">
-            <span>SBLAST IS MY FAVOURITE GUY</span>
-            <span>SCIZOR IS THE BEST EVER</span>
-            <span>POWERED BY NEOCITIES</span>
-            <span>WATCH MOB PYSCHO 100</span>
-            <a href="/man/"><p></p></a>
-            <span>DA MAN</span>
-        </div>
-        <div class="text-scroll-content">
-            <span>SBLAST IS MY FAVOURITE GUY</span>
-            <span>SCIZOR IS THE BEST EVER</span>
-            <span>POWERED BY NEOCITIES</span>
-            <span>WATCH MOB PYSCHO 100</span>
-            <a href="/man/"><p></p></a>
-            <span>DA MAN</span>
-        </div>
-    </div>
-    <!-- Navigation -->
+        <video class="background-video" autoplay="" loop=""><source src="https://files.catbox.moe/b1o57w.webm" type="video/mp4">Your browser does not support the video tag.</video>
+            <span>Julicubed.</span>
     <nav class="nav">
-        <a href="/">>>HOME</a>
-        <a href="/about/">>>ABOUT</a>
-        <a href="/art/">>>ART</a>
-        <a href="/blog/">>>BLOG</a>
-        <a href="/guest-book/">>>GUEST</a>
-        <a href="/links/#personal">>>LINKS</a>
+        <a href="/">> Home</a>
+        <a href="/about/">> About</a>
+        <a href="/art/">> Art</a>
+        <a href="/mblog/">> mBlog</a>
+        <a href="/blog/">> Blog</a>
+        <a href="/guest-book/">> Guest</a>
+        <a href="/links/#personal">> Links</a>
     </nav>
-    <!-- Marquee -->
-    <div class="text-scroll">
-        <div class="text-scroll-content">
-            <span>SBLAST IS MY FAVOURITE GUY</span>
-            <span>SCIZOR IS THE BEST EVER</span>
-            <span>POWERED BY NEOCITIES</span>
-            <span>WATCH MOB PYSCHO 100</span>
-            <a href="/man/"><p></p></a>
-            <span>DA MAN</span>
-        </div>
-        <div class="text-scroll-content">
-            <span>SBLAST IS MY FAVOURITE GUY</span>
-            <span>SCIZOR IS THE BEST EVER</span>
-            <span>POWERED BY NEOCITIES</span>
-            <span>WATCH MOB PYSCHO 100</span>
-            <a href="/man/"><p></p></a>
-            <span>DA MAN</span>
-        </div>
+    </header>
+    <!-- Navigation -->
+    <div class="bar">
+    <div></div>
     </div>
     <!-- Main Content -->
     <div class="content">
         {{ content | safe }}
     </div>
-    <footer class="bottom-bar">
+    {# <footer class="bottom-bar">
         {% set latestVer = collections.updates[collections.updates.length -1]%}
         <span>est. 2023 | version {{ latestVer.data.version }} | <a href="/credits/">credits</a></span>
         <span>
@@ -108,12 +77,52 @@
           <option value="2.0">2.0</option>
         </select>
         </span>
-    </footer>
+    </footer> #}
+</div>
+<div class="footer">
+        {% set latestVer = collections.updates[collections.updates.length -1]%}
+    <span>Version {{ latestVer.data.version }}</span> <a href="/credits/">credits</a>
 </div>
 <audio id="mySound" style="display: none" preload="auto">
     <source src="https://files.catbox.moe/bc2t8s.mp3" type="audio/mpeg" />
 </audio>
 </body>
+
+<script>
+    var ocean = document.getElementById("ocean"),
+        waveWidth = 10,
+        waveCount = Math.floor(window.innerWidth / waveWidth),
+        docFrag = document.createDocumentFragment();
+
+    for (var i = 0; i < waveCount; i++) {
+        var wave = document.createElement("div");
+        wave.className += " wave";
+        docFrag.appendChild(wave);
+        wave.style.left = i * waveWidth + "px";
+        wave.style.webkitAnimationDelay = (i / 100) + "s";
+    }
+
+    ocean.appendChild(docFrag);
+</script>
+
+<script>
+  function showSiteInfo(info) {
+    if (info.error) {
+      document.querySelector('[id^="nc-"]').textContent = info.error;
+      return;
+    }
+    function show(id, text) {
+      const el = document.getElementById(id);
+      if (el) el.textContent = text;
+    }
+    show("nc-last-updated", new Date(info.last_updated).toLocaleDateString());
+    show("nc-created", new Date(info.created_at).toLocaleDateString());
+    show("nc-views", info.views.toLocaleString());
+    show("nc-hits", info.hits.toLocaleString());
+    show("nc-tags", info.tags.join(", "));
+  }
+</script>
+<script src="https://resrc.cock.institute/v1/neocities?site=jaxterstars&callback=showSiteInfo"></script>
 
 </html>
 

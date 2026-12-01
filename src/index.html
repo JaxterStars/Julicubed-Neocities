@@ -6,14 +6,45 @@ partialsCSS:
 - /css/_partials/profile.css
 - /css/_partials/media.css
 ---
+
+<head>
+</head>
+
 <div class="index-content">
     <!-- Left Sidebar -->
     <div class="sidebar-l">
-        {% include "../_partials/profile.njk" %}
+        <div class="box" style="margin: 0;">
+            <div class="box-title">
+                <span>STATS</span>
+                <div class="dots"></div>
+            </div>
+            <div class="box-content">
+                <span>updated: <span id="nc-last-updated">loading...</span></span>
+                <br>
+                <span>Views: <span id="nc-views">loading...</span></span>
+            </div>
+        </div>
+        <!-- Button Box -->
+        <div class="box">
+            <div class="box-title">
+                <span>BUTTON</span>
+                <div class="dots"></div>
+            </div>
+            <div class="box-content">
+                <div class="button">
+                    <a href="">
+                        <img src="/img/button.png" alt="Julicubed's Button">
+                    </a>
+                    <textarea style="resize: none; width: 100%;font-size: 0.625rem;"
+                        readonly="">&lt;a href="https://jaxterstars.neocities.org" target="_blank"&gt;&lt;img src="https://jaxterstarsneocities.org/img/button.png"&gt;&lt;/a&gt;</textarea>
+                </div>
+            </div>
+        </div>
         <!-- RSS -->
         <section class="box rss-box">
             <div class="box-title">
                 <span>RSS</span>
+                <div class="dots"></div>
             </div>
             <div class="box-content rss-content">
                 <a href="/updates.xml" class="rss">
@@ -26,196 +57,36 @@ partialsCSS:
                 </a>
             </div>
         </section>
-        <!-- STATUS -->
-        <div class="box status-box">
-            <div class="box-title">
-                <span>STATUS</span>
-            </div>
-            <div class="box-content">
-                <div class="status-block">
-                    {% for status in collections.status reversed %}
-                    <span><p>[{{ status.date | niceDate }}]</p> {{ status.templateContent | raw }}</span>
-                    {% endfor %}
-                </div>
-            </div>
-        </div>
-        <!-- Media Box -->
-        <div class="box">
-            <div class="box-title">
-                <span>MEDIA</span>
-            </div>
-            <div class="box-content media">
-                <div class="media-entry">
-                    <span>Playing</span> <span>Yume Nikki</span>
-                </div>
-                <div class="media-entry">
-                    <span>Watching</span> <span>Spiderman BND</span>
-                </div>
-                <div class="media-entry">
-                    <span>Listening</span> <span>Paramore</span>
-                </div>
-                <div class="media-entry">
-                    <span>Reading</span> <span>Nothing</span>
-                </div>
-            </div>
-        </div>
-        <img src="img/Index/ad1.gif" class="ad">
-        <img src="img/Index/ad2.gif" class="ad">
-    </div>
-    <!-- Middle Bar -->
-    <div class="sidebar-m">
-        <!-- Welcome Box -->
-        <div class="box" style="margin: unset">
-            <div class="box-title">
-                <span>WELCOME</span>
-            </div>
-            <div class="box-content welcome-content">
-                <div class="textbox welcome-box1">
-                    <h1>WELCOME</h1>
-                    <p>Hello and welcome to my site.</p>
-                    <p>This is a place to primarily share my thoughts and feelings on various subjects and to also to
-                        host my artwork.</p>
-                </div>
-                <div class="textbox welcome-box2">
-                    <h1>CONTACT</h1>
-                    <p>You can find my contact details in various places around this site such as the about page.</p>
-                </div>
-                <div class="textbox welcome-box3">
-                    <h1>ROADMAP</h1>
-                    <p>This site is far from complete, and I am currently finishing up the website overhaul.</p>
-                </div>
-            </div>
-        </div>
-        <!-- Blog Box  -->
-        <div class="box">
-            <div class="box-title">
-                <span>BLOG - LATEST</span>
-            </div>
-            <div class="box-content">
-                <div class="blog-entry">
-                {% for post in collections.post reversed limit:3 %}
-                <a href="{{post.url}}">{{ post.data.title }} - {{ post.date | niceDate }}</a>
-                {% endfor %}
-                </div>
-            </div>
-        </div>
-        <!-- Latest Review -->
-        <div class="box">
-            <div class="box-title">
-                <span>ART - LATEST</span>
-            </div>
-            <div class="box-content art">
-                    {% assign recent_art = collections.art | reverse %}
-                    {% for art in recent_art limit:4 %}
-                    <a href="{{ art.url }}"><img src="/img/art/thumbnails/{{ art.data.thumbnail }}"
-                            loading="lazy" /></a>
-                    {% endfor %}
-            </div>
-        </div>
-        <!-- Latest Review -->
-        <div class="box">
-            <div class="box-title">
-                <span>REVIEW - LATEST </span>
-            </div>
-            <div class="box-content">
-                <div class="review">
-                    <img src="/img/Index/review.jpg" alt="Screenshot of Splatoon Raiders">
-                    <div class="textbox textbox-review">
-                        <h1>COMING SOON</h1>
-                        <p>Reviws are in the process of being made. Please come later...</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Two split -->
-        <div class="two-split">
-            <!-- Pic of the day -->
-            <div class="box">
-                <div class="box-title">
-                    <span>PIC OF THE DAY</span>
-                </div>
-                <div class="box-content pic">
-                    <img src="/img/Index/pic-of-the-day.jpg" style="height: 10.65rem;" alt="Fredd Durst">
-                </div>
-            </div>
-            <!-- Webrings -->
-            <div class="box">
-                <div class="box-title">
-                    <span>WEBRINGS</span>
-                </div>
-                <div class="box-content webrings pic">
-                    <div id='gfdkris'> 
-                  <script type="text/javascript" src="https://fabstarotcorner.neocities.org/webring/onionring-variables.js"></script>
-                  <script type="text/javascript" src="https://fabstarotcorner.neocities.org/webring/onionring-widget.js"></script>
-              </div>
-            
-
-                </div>
-            </div>
-        </div>
-        <div class="box">
-            <div class="box-content stamp-scroll">
-            <div class="stamp-scroll-content">
-                <img src="/img/Index/stamp.png">
-                <img src="/img/Index/stamp2.gif">
-                <img src="/img/Index/stamp3.png">
-                <img src="/img/Index/stamp4.png">
-                <img src="/img/Index/stamp5.png">
-                <img src="/img/Index/stamp6.gif">
-                <img src="/img/Index/stamp7.png">
-                <img src="/img/Index/stamp8.png">
-            </div>
-            <div class="stamp-scroll-content">
-                <img src="/img/Index/stamp.png">
-                <img src="/img/Index/stamp2.gif">
-                <img src="/img/Index/stamp3.png">
-                <img src="/img/Index/stamp4.png">
-                <img src="/img/Index/stamp5.png">
-                <img src="/img/Index/stamp6.gif">
-                <img src="/img/Index/stamp7.png">
-                <img src="/img/Index/stamp8.png">
-            </div>
-
-            </div>
-        </div>
-    </div>
-    <!-- Right Sidebar -->
-    <div class="sidebar-r">
-        <!-- STATS -->
-        <div class="box" style="margin: 0;">
-            <div class="box-title">
-                <span>STATS</span>
-            </div>
-            <div class="box-content">
-                <ws-widget type="hc" iid="3487" class="stats" ></ws-widget>
-            </div>
-        </div>
         <!-- Updates -->
         <div class="box">
             <div class="box-title">
                 <span>UPDATES</span>
+                <div class="dots"></div>
             </div>
             <div class="box-content">
                 <div class="status-block">
                     {% for updates in collections.updates reversed %}
-                    <span><p>[{{ updates.date | niceDate }}]</p> {{ updates.templateContent | raw }}</span>
+                    <span>
+                        <p>[{{ updates.date | niceDate }}]</p> {{ updates.templateContent | raw }}
+                    </span>
                     {% endfor %}
                 </div>
 
             </div>
         </div>
-        <!-- Button Box -->
-        <div class="box">
+        <!-- STATUS -->
+        <div class="box status-box">
             <div class="box-title">
-                <span>BUTTON</span>
+                <span>STATUS</span>
+                <div class="dots"></div>
             </div>
             <div class="box-content">
-                <div class="button">
-                    <a href="">
-                        <img src="/img/button.png" alt="Julicubed's Button">
-                    </a>
-                    <textarea style="resize: none; width: 100%;font-size: 0.625rem;"
-                        readonly="">&lt;a href="https://jaxterstars.neocities.org" target="_blank"&gt;&lt;img src="https://jaxterstarsneocities.org/img/button.png"&gt;&lt;/a&gt;</textarea>
+                <div class="status-block">
+                    {% for status in collections.status reversed %}
+                    <span>
+                        <p>[{{ status.date | niceDate }}]</p> {{ status.templateContent | raw }}
+                    </span>
+                    {% endfor %}
                 </div>
             </div>
         </div>
@@ -223,25 +94,100 @@ partialsCSS:
         <div class="box">
             <div class="box-title">
                 <span>FRIENDS</span>
+                <div class="dots"></div>
             </div>
             <div class="box-content friends">
                 <a href="https://cleggs.neocities.org" class="button-icon" target="_blank"><img
-                        src="/img/neighbors/cleggsbutton.gif"  alt="Cleggs's Button"> <span>CLEGGS</span></a>
-                <a href="" class="button-icon" target="_blank"><img src="/img/Index/button.png" alt=""> <span>????</span></a>
-                <a href="" class="button-icon" target="_blank"><img src="/img/Index/button.png" alt=""> <span>????</span></a>
-                <a href="" class="button-icon" target="_blank"><img src="/img/Index/button.png" alt=""> <span>????</span></a>
-            </div>
-        </div>
-        <!-- Featured Game -->
-        <div class="box">
-            <div class="box-title">
-                <span>FEATURED GAME</span>
-            </div>
-            <div class="box-content pic">
-                <a href="https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Metroid-Dread-1987653.html" target="_blank">
-                    <img src="/img/Index/featured-game.png" style="height: 100%;" alt="Metroid Dread">
-                </a>
+                        src="/img/neighbors/cleggsbutton.gif" alt="Cleggs's Button"> <span>CLEGGS</span></a>
+                <a href="" class="button-icon" target="_blank"><img src="/img/Index/button.png" alt="">
+                    <span>????</span></a>
+                <a href="" class="button-icon" target="_blank"><img src="/img/Index/button.png" alt="">
+                    <span>????</span></a>
+                <a href="" class="button-icon" target="_blank"><img src="/img/Index/button.png" alt="">
+                    <span>????</span></a>
             </div>
         </div>
     </div>
+    <!-- Middle Bar -->
+    <div class="sidebar-m">
+        <!-- Banner -->
+        <!-- Welcome -->
+        <div class="box welcome">
+            <div class="box-title">
+                <span>Welcome</span>
+                <div class="dots"></div>
+            </div>
+            <div class="box-content">
+                <div class="textbox">
+                    <h1>Welcome</h1>
+                    <p>
+                        <img src="/img/index/welcome.png" style="float: right; max-width: 30%; height: auto; display: block;">
+                        Hello and welcome to my site. This is a place to host my random thoughts and art. I frequently do Splatoon renders as you may have already noticed but I do sometimes do other artistic endeavors.
+                        <p>My blog is pretty inactive sadly, I am not the best at writing blog posts haha. I'll try my best to fix that in the future. I hope you enjoy your stay!</p>
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!-- Latest Art -->
+        <div class="box">
+            <div class="box-title">
+                <span>ART - LATEST</span>
+                <div class="dots"></div>
+            </div>
+            <div class="box-content art">
+                {% assign recent_art = collections.art | reverse %}
+                {% for art in recent_art limit:5 %}
+                <a href="{{ art.url }}"><img src="/img/art/thumbnails/{{ art.data.thumbnail }}" loading="lazy" /></a>
+                {% endfor %}
+            </div>
+        </div>
+        <!-- Blog Box  -->
+        <div class="box">
+            <div class="box-title">
+                <span>BLOG - LATEST</span>
+                <div class="dots"></div>
+            </div>
+            <div class="box-content">
+                <div class="blog-entry">
+                    {% for post in collections.post reversed limit:3 %}
+                    <a href="{{post.url}}">{{ post.data.title }} - {{ post.date | niceDate }}</a>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+        <!-- Two split -->
+        <div class="two-split fill">
+            <!-- Pic of the day -->
+            <div class="box">
+                <div class="box-title">
+                    <span>PIC OF THE DAY</span>
+                    <div class="dots"></div>
+                </div>
+                <div class="box-content fill">
+                    <div class="pic"></div>
+                </div>
+            </div>
+            <!-- Webrings -->
+            <div class="box">
+                <div class="box-title">
+                    <span>WEBRINGS</span>
+                    <div class="dots"></div>
+                </div>
+                <div class="box-content webrings fill">
+                    <div id='gfdkris'>
+                        <script type="text/javascript"
+                            src="https://fabstarotcorner.neocities.org/webring/onionring-variables.js"></script>
+                        <script type="text/javascript"
+                            src="https://fabstarotcorner.neocities.org/webring/onionring-widget.js"></script>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Right Sidebar -->
+
+
+
 </div>

@@ -1,4 +1,17 @@
 
+.content {
+    max-width: 39.2rem;
+    margin: auto;
+}
+
+.post-content {
+    position: relative;
+}
+
+.navbar {
+    margin-left: -9%;
+}
+
 h1, p {
     margin: 1rem;
 }
@@ -35,5 +48,9 @@ img {
     .post-content {
         padding: unset;
         gap: unset;
+    }
+
+    .content {
+        max-width: 100%;
     }
 }
