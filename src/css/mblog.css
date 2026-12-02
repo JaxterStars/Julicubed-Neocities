@@ -36,6 +36,12 @@
     border: 1px solid var(--border-color);
 }
 
+.post-content-bottom {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
 @media (max-width: 780px) {
     .mblog-content {
         max-width: 98%;

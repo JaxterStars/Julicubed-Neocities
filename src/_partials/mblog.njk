@@ -5,7 +5,11 @@
         </div>
         <div class="post-content">
             {{ mblog.content }}
-            <p><i>[{{ mblog.date | niceDate }}]</i> 
-             </p>
+            <div class="post-content-bottom"><p><i>[{{ mblog.date | niceDate }}]</i> 
+             </p><div class="upvote-widget" data-upvote-widget="{{ mblog.date }}">
+  <button type="button">❤︎</button>
+  <span>0</span>
+  </div>
+</div>
         </div>
     </div>

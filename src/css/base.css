@@ -147,6 +147,7 @@ body {
 
 }
 
+
 a {
 
     text-decoration: none;
@@ -443,6 +444,21 @@ select {
     position: absolute;
     top: 1%;
     left: 1%;
+}
+
+.upvote-widget button {
+    border: 1px solid var(--black);
+  border-radius: 2px;
+  background: unset;
+}
+
+.upvote-widget button:not(:disabled):hover {
+  filter: brightness(0.9);
+}
+
+/* after upvote: */
+.upvote-widget[data-upvoted] button {
+  color: var(--primary2)
 }
 
 @media (prefers-reduced-motion: reduce) {
