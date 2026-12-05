@@ -1,0 +1,64 @@
+---
+style: /css/blog.css
+layout: base.njk
+---
+
+<section class="blog-content">
+    <main class="sidebar-m">
+        <section class="box" style="margin:unset">
+            <h2 class="box-title">
+                Blog
+            </h2>
+            <article class="box-content blog-post">
+                {{ content | safe }}
+            </article>
+        </section>
+    </main>
+
+    <aside class="sidebar-r">
+        <section class="box">
+            <h2 class="box-title">
+                Note
+            </h2>
+            <article class="box-content">
+                <div class="textbox">
+                    <h2>BLOG</h2>
+                    <p>This is the blog section. I will be posting about various topics here.</p>
+                </div>
+            </article>
+        </section>
+        <section class="box">
+            <h2 class="box-title">
+                Archive
+            </h2>
+            <article class="box-content category button">
+                <a href="/archive">Archive</a>
+            </article>
+        </section>
+        <section class="box">
+            <h2 class="box-title">
+                Categories
+            </h2>
+            <article class="box-content category button">
+                {% for cat in collections.categories | reverse %}
+                <a href="/categories/{{ cat | slugify }}/">{{ cat }}</a>
+                {% endfor %}
+            </article>
+        </section>
+        <section class="box rss-box">
+            <h2 class="box-title">
+                RSS
+            </h2>
+            <article class="box-content rss-content button">
+                <a href="/updates.xml" class="rss">
+                    <img src="/img/Index/rss.svg" alt="">
+                    Site Updates
+                </a>
+                <a href="/feed.xml" class="rss">
+                    <img src="/img/Index/rss.svg" alt="">
+                    Blog Posts
+                </a>
+            </article>
+        </section>
+    </aside>
+</div>

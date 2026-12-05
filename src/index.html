@@ -12,13 +12,10 @@ partialsCSS:
 
 <div class="index-content">
     <!-- Left Sidebar -->
-    <div class="sidebar-l">
-        <div class="box" style="margin: 0;">
-            <div class="box-title">
-                <span>STATS</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content">
+    <aside class="sidebar-l">
+        <section class="box" style="margin: 0;">
+                <h2 class="box-title">Stats</h2>
+            <article class="box-content">
                 <span>updated: <span id="nc-last-updated">loading...</span></span>
                 <br>
                 <span>Views: <span id="nc-views">loading...</span></span>
@@ -26,109 +23,91 @@ partialsCSS:
                     <button type="button">❤︎</button>
                     <span>0</span>
                 </div>
-            </div>
-        </div>
+            </article>
+        </section>
         <!-- Button Box -->
-        <div class="box">
-            <div class="box-title">
-                <span>BUTTON</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content">
-                <div class="button">
-                    <a href="">
+        <section class="box">
+            <h2 class="box-title">
+                Button
+            </h2>
+            <article class="box-content julian-button">
                         <img src="/img/button.png" alt="Julicubed's Button">
-                    </a>
-                    <textarea style="resize: none; width: 100%;font-size: 0.625rem;"
-                        readonly="">&lt;a href="https://jaxterstars.neocities.org" target="_blank"&gt;&lt;img src="https://jaxterstarsneocities.org/img/button.png"&gt;&lt;/a&gt;</textarea>
-                </div>
-            </div>
-        </div>
+                    <label for="my button">Add my button <br> (hotlink OK)</label>
+                    <textarea style="resize: none; width: 100%;font-size: 0.625rem;" name="add my button"
+                        readonly="" id="my button">&lt;a href="https://jaxterstars.neocities.org" target="_blank"&gt;&lt;img src="https://jaxterstarsneocities.org/img/button.png"&gt;&lt;/a&gt;</textarea>
+            </article>
+        </section>
         <!-- RSS -->
         <section class="box rss-box">
-            <div class="box-title">
-                <span>RSS</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content rss-content">
+            <h2 class="box-title">
+                RSS
+            </h2>
+            <article class="box-content rss-content button">
                 <a href="/updates.xml" class="rss">
-                    <img src="/img/Index/rss.svg" alt="RSS">
-                    <span>Site Updates</span>
+                    <img src="/img/Index/rss.svg" alt="">
+                    Site Updates
                 </a>
                 <a href="/feed.xml" class="rss">
-                    <img src="/img/Index/rss.svg" alt="RSS">
-                    <span>Blog Posts</span>
+                    <img src="/img/Index/rss.svg" alt="">
+                    Blog Posts
                 </a>
-            </div>
+            </article>
         </section>
         <!-- Updates -->
-        <div class="box">
-            <div class="box-title">
-                <span>UPDATES</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content">
-                <div class="status-block">
+        <section class="box">
+            <h2 class="box-title">
+                Updates
+            </h2>
+            <article class="box-content status-block" tabindex="0">
                     {% for updates in collections.updates reversed %}
-                    <span>
                         <p>[{{ updates.date | niceDate }}]</p> {{ updates.templateContent | raw }}
-                    </span>
                     {% endfor %}
-                </div>
-
-            </div>
-        </div>
+            </article>
+        </section>
         <!-- STATUS -->
-        <div class="box status-box">
-            <div class="box-title">
-                <span>STATUS</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content">
-                <div class="status-block">
+        <section class="box">
+            <h2 class="box-title">
+                Status
+            </h2>
+            <article class="box-content status-block" tabindex="0">
                     {% for status in collections.status reversed %}
-                    <span>
                         <p>[{{ status.date | niceDate }}]</p> {{ status.templateContent | raw }}
-                    </span>
                     {% endfor %}
-                </div>
-            </div>
-        </div>
+            </article>
+        </section>
         <!-- Friends Box  -->
-        <div class="box">
-            <div class="box-title">
-                <span>Neighbours</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content friends">
+        <section class="box">
+            <h2 class="box-title">
+                Neighbors
+            </h2>
+            <article class="box-content friends button">
                 <a href="https://cleggs.neocities.org" class="button-icon" target="_blank"><img
-                        src="/img/neighbors/cleggsbutton.gif" alt="Cleggs's Button"> <span>CLEGGS</span></a>
+                        src="/img/neighbors/cleggsbutton.gif" alt=""> CLEGGS</a>
                 <a href="https://gemmiewow.com/" class="button-icon"><img
                         src="https://gemmiewow.com/images/friends/button_gem.gif" width="88" height="31"
-                        alt="Gemmie's corner">
-                    <span>GEMMIE</span></a>
+                        alt="">
+                    GEMMIE</a>
                 <a href="" class="button-icon" target="_blank"><img src="/img/Index/button.png" alt="">
-                    <span>????</span></a>
+                    ????</a>
                 <a href="" class="button-icon" target="_blank"><img src="/img/Index/button.png" alt="">
-                    <span>????</span></a>
-            </div>
-        </div>
-    </div>
+                    ????</a>
+            </article>
+        </section>
+    </aside>
     <!-- Middle Bar -->
-    <div class="sidebar-m">
+    <main class="sidebar-m">
         <!-- Banner -->
         <!-- Welcome -->
-        <div class="box welcome">
-            <div class="box-title">
-                <span>Welcome</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content">
+        <section class="box welcome">
+            <h2 class="box-title">
+                Welcome
+            </h2>
+            <article class="box-content">
                 <div class="textbox">
                     <h1>Welcome</h1>
                     <p>
                         <img src="/img/Index/welcome.png"
-                            style="float: right; max-width: 30%; height: auto; display: block;">
+                            style="float: right; max-width: 30%; height: auto; display: block;" alt="">
                         Hello and welcome to my site. This is a place to host my random thoughts and art. I frequently
                         do Splatoon renders as you may have already noticed but I do sometimes do other artistic
                         endeavors.
@@ -136,54 +115,47 @@ partialsCSS:
                         to fix that in the future. I hope you enjoy your stay!</p>
                     </p>
                 </div>
-            </div>
-        </div>
+            </article>
+        </section>
         <!-- Latest Art -->
-        <div class="box">
-            <div class="box-title">
-                <span>ART - LATEST</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content art">
+        <section class="box">
+            <h2 class="box-title">
+                Latest art
+            </h2>
+            <article class="box-content art">
                 {% assign recent_art = collections.art | reverse %}
                 {% for art in recent_art limit:5 %}
-                <a href="{{ art.url }}"><img src="/img/art/thumbnails/{{ art.data.thumbnail }}" loading="lazy" /></a>
+                <a href="{{ art.url }}"><img src="/img/art/thumbnails/{{ art.data.thumbnail }}" loading="lazy" alt="{{ art.data.title }}"/></a>
                 {% endfor %}
-            </div>
-        </div>
+            </article>
+        </section>
         <!-- Blog Box  -->
-        <div class="box">
-            <div class="box-title">
-                <span>BLOG - LATEST</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content">
-                <div class="blog-entry">
+        <section class="box">
+            <h2 class="box-title">
+                Latest blog
+            </h2>
+            <article class="box-content blog-entry button">
                     {% for post in collections.post reversed limit:3 %}
                     <a href="{{post.url}}">{{ post.data.title }} - {{ post.date | niceDate }}</a>
                     {% endfor %}
-                </div>
-            </div>
-        </div>
+            </article>
+        </section>
         <!-- Two split -->
         <div class="two-split fill">
             <!-- Pic of the day -->
-            <div class="box">
-                <div class="box-title">
-                    <span>PIC OF THE DAY</span>
-                    <div class="dots"></div>
-                </div>
-                <div class="box-content fill">
-                    <div class="pic"></div>
-                </div>
-            </div>
+            <section class="box">
+                <h2 class="box-title">
+                    picture of the day
+                </h2>
+                <article class="box-content fill pic" aria-label="Toro and Kuro sitting on donut chairs and eating donuts">
+                </article>
+            </section>
             <!-- Webrings -->
-            <div class="box">
-                <div class="box-title">
-                    <span>WEBRINGS</span>
-                    <div class="dots"></div>
-                </div>
-                <div class="box-content webrings fill">
+            <section class="box">
+                <h2 class="box-title">
+                    Webrings
+                </h2>
+                <article class="box-content webrings fill">
                     <div id='gfdkris'>
                         <script type="text/javascript"
                             src="https://fabstarotcorner.neocities.org/webring/onionring-variables.js"></script>
@@ -194,12 +166,8 @@ partialsCSS:
                     <link rel="stylesheet" href="https://electric-tenshi.nekoweb.org/vocaring/vocaring.css">
                     <script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-variables.js"></script>
                     <script src="https://electric-tenshi.nekoweb.org/vocaring/vocaring-widget.js"></script>
-                </div>
-            </div>
+                </article>
+            </section>
         </div>
-    </div>
-    <!-- Right Sidebar -->
-
-
-
+    </main>
 </div>

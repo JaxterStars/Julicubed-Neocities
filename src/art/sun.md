@@ -7,6 +7,6 @@ artCategories: ["Splatoon","Gift","2026"]
 
 ---
 
-![ALT TEXT](/img/art/sun.jpg "TITLE")
+![Sun, a male octoling in work attire holding a dynamo splat roller whilst looking to the side grinning.](/img/art/sun.jpg "Sun")
 
 Gift art for my friend Sun.

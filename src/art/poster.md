@@ -7,4 +7,4 @@ artCategories: ["Splatoon","2025"]
 
 ---
 
-![ALT TEXT](/img/art/poster.jpg "TITLE")
+![A green brutalist mock magazine cover of a male octoling holding a dualie squelcher to the camera. the text on the magazine cover is in illegible Splatoon script.](/img/art/poster.jpg "Dualies")

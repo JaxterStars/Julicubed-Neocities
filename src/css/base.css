@@ -1,10 +1,19 @@
 /* ROOT */
 :root {
+
+    /* color */
+    
+    --primary1: rgba(7, 145, 235, 1);
+    --primary2: #f4780b;
+    --black: rgba(21, 20, 20, 1);
+    --white: #faf8f7;
+
+    /* semantic */
     --button-color: var(--black);
     --button-color-hover: var(--primary2);
     --button-font-color: var(--primary2);
+    --link-color: var(--primary1);
     --wrap-color: var(--white);
-    --marquee-color: var(--white);
     --nav-color: var(--white);
     --nav-color-hover: var(--white);
     --box-content-color: var(--white);
@@ -13,22 +22,23 @@
     --h1: var(--black);
     --nav-color-bg: var(--black);
     --dither-gradient: var(--white);
-    --banner-bg: url("/img/Index/banner.png");
-    --sub-banner-bg: url("/img/Index/ban.png");
-    --bg-image: rgb(216, 216, 216);
+    --bg-image: var(--white);
     --bg-color: var(--white);
-    --font: "Console Square";
     --footer: var(--white);
     --border-color: var(--black);
     --comment-text: var(--black);
-    --primary1: rgba(7, 145, 235, 1);
-    --primary2: rgb(244, 120, 11);
-    --black: rgba(21, 20, 20, 1);
-    --white: rgba(250, 248, 247, 1);
     --h1-font-color: var(--primary2);
     --font-color: var(--black);
-    --title-color: var(--primary2)
+    --title-color: var(--black);
+
+    /* image */
+    --banner-bg: url("/img/Index/banner.png");
+    --sub-banner-bg: url("/img/Index/ban.png");
+
+    /* font */
+    --font: "Console Square";
 }
+
 /* FONTS  */
 
 @font-face {
@@ -78,9 +88,6 @@
     src: url("/fonts/ConsoleSquareBeta-Thin.otf") format(opentype);
     font-weight: 100;
 }
-
-/* FONTS END */
-
 
 /* Main */
 
@@ -147,11 +154,15 @@ body {
 
 }
 
+.sidebar-l, .sidebar-m, .sidebar-r {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem
+}
 
 a {
 
-    text-decoration: none;
-    color: var(--button-font-color)
+    text-decoration: underline;
 }
 
 p {
@@ -217,22 +228,6 @@ select {
     color: var(--font-color)
 }
 
-.bottom-bar {
-    display: flex;
-    justify-content: space-between;
-    padding: 0.1875rem;
-}
-
-.bottom-bar span {
-    color: var(--font-color)
-}
-
-.bar {
-    display: grid;
-    grid-template-columns: 50% 1fr;
-    background: var(--white);
-}
-
 .nav {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
@@ -256,40 +251,9 @@ select {
     transform:translateY(10%);
 }
 
-/* Marquee */
-.text-scroll {
-    --gap: 1rem;
-    border-bottom: 0.0625rem var(--border-color) solid;
-    overflow: hidden;
-    display: flex;
-    gap: var(--gap);
-    background-color: var(--marquee-color);
-}
-
-.text-scroll-content {
-    flex-shrink: 0;
-    display: flex;
-    justify-content: space-around;
-    min-width: 100%;
-    gap: var(--gap);
-    animation: scroll 90s linear infinite;
-}
-
-@keyframes scroll {
-    from {
-        transform: translateX(0);
-    }
-
-    to {
-        transform: translateX(calc(-100% - var(--gap)));
-    }
-}
-
-/* Marquee end */
 
 /* Box */
 .box {
-    margin-top: 0.5rem;
     border: 1px var(--border-color) solid;
     border-radius: 2px;
     width: 100%;
@@ -314,16 +278,6 @@ select {
     pointer-events: none;
 }
 
-.sub-banner {
-    background-color: rgb(152, 152, 152);
-    background: var(--sub-banner-bg);
-    background-size: cover;
-    background-position: right;
-    min-height: 9.375rem;
-    box-shadow: inset 0rem 0rem 0.625rem var(--white);
-    margin-top: 0;
-}
-
 .banner span {
     
     position: absolute;
@@ -341,19 +295,21 @@ select {
 .box-title {
     background: var(--dither-gradient);
     text-transform: uppercase;
-    background-blend-mode: multiply;
     background-size: 3.125rem, auto;
     padding: 0.125rem 0.3125rem;
     color: var(--title-color);
     font-weight: 700;
+    font-size: unset;
+    margin: 0;
     display: flex;
     gap: 0.5rem;
     border-radius: 2px 2px 0px 0px;
-    /* clip-path: polygon(0 0, 95% 0%, 100% 40%, 100% 100%, 0 100%); */
 }
 
-.dots {
 
+
+.box-title::after {
+    content: "";
     background-image: radial-gradient(circle at center,
             var(--black) 0.0625rem,
             transparent 0);
@@ -377,9 +333,6 @@ select {
     flex-grow: 1;
 }
 
-.text-scroll-mobile {
-    display: none;
-}
 
 /* Chatroom */
 .chatroom {
@@ -444,6 +397,10 @@ select {
     position: absolute;
     top: 1%;
     left: 1%;
+}
+
+.button a {
+    color: var(--button-font-color);
 }
 
 .upvote-widget button {

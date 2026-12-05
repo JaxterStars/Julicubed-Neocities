@@ -14,7 +14,7 @@
     align-items: flex-start;
 }
 
-.pfp img {
+.pfp {
     width: 80px;
     height: 80px;
     border-radius: 4px;
@@ -32,7 +32,10 @@
 }
 
 .post-content img {
+    max-height: 500px;
     max-width: 100%;
+    margin: auto;
+    display: block;
     border: 1px solid var(--border-color);
 }
 

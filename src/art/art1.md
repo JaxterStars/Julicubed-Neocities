@@ -7,6 +7,6 @@ artCategories: ["Splatoon","Gift","2025"]
 
 ---
 
-![ALT TEXT](/img/art/carp.jpg "TITLE")
+![Carp, an inkling who is wearing a blue outfit and a blue visor sitting ontop of a tri slosher with a grin](/img/art/carp.jpg "Carp")
 
 This is gift art for my friend carp.

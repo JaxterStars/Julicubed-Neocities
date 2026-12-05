@@ -4,8 +4,8 @@ layout: /base.njk
 style: /css/mblog.css
 partialsCSS:
 ---
-<div class="mblog-content">
+<main class="mblog-content">
     {% for mblog in collections.mblog reversed %}
     {% include "../_partials/mblog.njk" %}
     {% endfor %}
-</div>
+</main>

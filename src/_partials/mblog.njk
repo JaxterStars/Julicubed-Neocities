@@ -1,15 +1,14 @@
-
-    <div class="post">
-        <div class="pfp">
-            <img src="/img/Index/pfp.jpg">
-        </div>
-        <div class="post-content">
-            {{ mblog.content }}
-            <div class="post-content-bottom"><p><i>[{{ mblog.date | niceDate }}]</i> 
-             </p><div class="upvote-widget" data-upvote-widget="{{ mblog.date }}">
-  <button type="button">❤︎</button>
-  <span>0</span>
-  </div>
-</div>
-        </div>
-    </div>
+<section class="post">
+        <img src="/img/Index/pfp.jpg" aria-hidden="true" class="pfp">
+    <article class="post-content">
+        {{ mblog.content }}
+        <article class="post-content-bottom">
+            <p><i>[{{ mblog.date | niceDate }}]</i>
+            </p>
+            <div class="upvote-widget" aria-hidden="true" data-upvote-widget="{{ mblog.date }}">
+                <button type="button">❤︎</button>
+                <span>0</span>
+            </div>
+        </>
+    </article>
+</section>

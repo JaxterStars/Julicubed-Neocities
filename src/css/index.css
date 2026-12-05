@@ -197,10 +197,14 @@
 /* Left content end */
 
 /* Right content */
-.button {
+.julian-button {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+}
+
+.julian-button label {
+    text-align: center;
 }
 
 .friends {
@@ -210,9 +214,11 @@
 }
 
 .button-icon {
-    display: flex;
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items:center;
     flex-wrap: wrap;
-    justify-content: space-around;
+    justify-content: flex-start;
     background: var(--button-color);
     padding: 0.25rem;
     width: 100%;

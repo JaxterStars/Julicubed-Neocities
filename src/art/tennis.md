@@ -7,6 +7,6 @@ artCategories: ["Splatoon","Gift","2026"]
 
 ---
 
-![ALT TEXT](/img/art/tennis.jpg "TITLE")
+![male octoling wearing a casual outfit in all yellow who is looking to the side with a smirk whilst holding glooga dualies. ](/img/art/tennis.jpg "Tennis Ball")
 
 tennis ball.

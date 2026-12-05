@@ -7,4 +7,4 @@ artCategories: ["Splatoon","2025"]
 
 ---
 
-![ALT TEXT](/img/art/poster2.jpg "TITLE")
+![A heavily edited mock magazine cover of a male inkling with the dualie squelchers in an active fight pose. the text on the magazine cover is in illegible Splatoon script.](/img/art/poster2.jpg "Kensa")

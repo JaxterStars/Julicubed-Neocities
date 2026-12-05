@@ -4,59 +4,17 @@ pagination:
   size: 1
   alias: artCategory
 permalink: "/art-categories/{{ artCategory | slugify }}/index.html"
-layout: /base.njk
+layout: /gallery.njk
 style: /css/gallery.css
 eleventyComputed:
-title: "Julicubed - Category: {{ artCategory }}"
+title: "Julicubed - Art"
 partialsCSS:
 ---
 
-<div class="gallery-content">
-    <div class="sidebar-m">
-        <div class="box" style="margin:unset">
-            <div class="box-title">
-                <span>ART GALLERY</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content">
-                <div class="gallery">
             {% assign posts = collections.art | filterByArtCategory: artCategory %}
             
                     {% for post in posts | reverse %}
-                    <a href="{{ post.url }}"><img src="/img/art/thumbnails/{{ post.data.thumbnail }}"
+                    <a href="{{ post.url }}"><img src="/img/art/thumbnails/{{ post.data.thumbnail }}" alt="{{ post.data.title }}"
                             loading="lazy" /></a> {{
                     post.data.dateString }}
                     {% endfor %}
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="sidebar-r">
-        <div class="box" style="margin:unset">
-            <div class="box-title">
-                <span>NOTE</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content">
-                <div class="textbox">
-                    <h2>ART GALLERY</h2>
-                    <p>This is my art gallery! I mostly do 3D renders, but sometimes I do 2D.</p>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="box" >
-            <div class="box-title">
-                <span>TAGS</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content category">
-                {% for cats in collections.artCategories reversed %}
-                <a href="/art-categories/{{ cats | slugify }}/">{{ cats }}</a>
-                {% endfor %}
-
-            </div>
-        </div>
-    </div>
-        </div>

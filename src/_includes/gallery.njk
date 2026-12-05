@@ -1,0 +1,41 @@
+---
+style: /css/gallery.css
+layout: base.njk
+---
+
+<div class="gallery-content">
+    <main class="sidebar-m">
+        <section class="box" style="margin:unset">
+            <h2 class="box-title">
+                Art
+            </h2>
+            <article class="box-content gallery">
+                {{ content | safe }}
+            </article>
+        </section>
+    </main>
+    <aside class="sidebar-r">
+        <section class="box" style="margin:unset">
+            <h2 class="box-title">
+                Note
+            </h2>
+            <article class="box-content">
+                <div class="textbox">
+                    <h2>ART GALLERY</h2>
+                    <p>This is my art gallery! I mostly do 3D renders, but sometimes I do 2D.</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="box">
+            <h2 class="box-title">
+                Tags
+            </h2>
+            <article class="box-content category button">
+                {% for cats in collections.artCategories | reverse %}
+                <a href="/art-categories/{{ cats | slugify }}/">{{ cats }}</a>
+                {% endfor %}
+            </article>
+        </section>
+    </aside>
+</div>

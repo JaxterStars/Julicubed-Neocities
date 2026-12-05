@@ -7,6 +7,6 @@ artCategories: ["Splatoon","Gift","2025"]
 
 ---
 
-![ALT TEXT](/img/art/chara.jpg "TITLE")
+![Pro chara, a male octoling who is wearing a casual outfit in red is jumping while holding the range blaster up in the air](/img/art/chara.jpg "Pro Chara")
 
 This is gift art for [prochara](https://www.youtube.com/channel/UC8oq21InluabCpgfuUg-Gcg)!

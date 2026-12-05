@@ -7,4 +7,4 @@ artCategories: ["Splatoon","2025"]
 
 ---
 
-![ALT TEXT](/img/art/poster3.jpg "TITLE")
+![Red minimal mock magazine poster of a male inkling with punk attire holding a heavy splatling grinning and looking to the side.](/img/art/poster3.jpg "Heavy")

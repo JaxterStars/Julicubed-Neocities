@@ -7,6 +7,6 @@ artCategories: ["Splatoon","2026"]
 
 ---
 
-![ALT TEXT](/img/art/Splatoween.jpg "TITLE")
+![Flash photograph selfie of a male inkling wearing halloween attire. ](/img/art/Splatoween.jpg "Splatoween")
 
 Splatoween 2026 render.

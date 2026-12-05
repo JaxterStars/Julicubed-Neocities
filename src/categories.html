@@ -4,99 +4,16 @@ pagination:
   size: 1
   alias: category
 permalink: "/categories/{{ category | slugify }}/index.html"
-layout: /base.njk
+layout: /blog-list.njk
 style: /css/blog.css
 eleventyComputed:
 title: "Julicubed - Category: {{ category }}"
 partialsCSS:
 ---
 
-
-<div class="blog-content">
-<div class="sidebar-m">
-    <div class="box" style="margin:unset">
-        <div class="box-title">
-            <span>ARCHIVE</span>
-                <div class="dots"></div>
-        </div>
-        <div class="box-content blog-post">
             {% assign posts = collections.post | filterByCategory: category %}
             {% for post in posts reversed %}
 
             <h1>{{ post.data.title }} - {{ post.date | niceDate }}</h1>
             {% excerpt post %} <a href="{{post.url}}">read more</a>
             {% endfor %}
-        <div class="navigation">
-            <p>
-                {% if pagination.href.previous %}
-                <a href=" {{ pagination.href.previous }}">Previous</a>
-                {% else %}
-                Previous
-                {% endif %}
-                /
-                {% if pagination.href.next %}
-                <a href=" {{ pagination.href.next }}">Next</a>
-                {% else %}
-                Next
-                {% endif %}
-            </p>
-        </div>
-        </div>
-        </div>
-
-</div>
-    <div class="sidebar-r">
-        <div class="box" style="margin:unset">
-            <div class="box-title">
-                <span>NOTE</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content">
-                <div class="textbox">
-                    <h2>BLOG</h2>
-                    <p>This is the blog section. I will be posting about various topics here.</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="box">
-            <div class="box-title">
-                <span>ARCHIVE</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content category">
-                <a href="/archive">Archive</a>
-            </div>
-        </div>
-        <div class="box">
-            <div class="box-title">
-                <span>CATEGORIES</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content category">
-                {% for cat in collections.categories reversed %}
-                <a href="/categories/{{ cat | slugify }}/">{{ cat }}</a>
-                {% endfor %}
-            </div>
-        </div>
-        <!-- RSS -->
-        <section class="box rss-box">
-            <div class="box-title">
-                <span>RSS</span>
-                <div class="dots"></div>
-            </div>
-            <div class="box-content rss-content">
-                <a href="/updates.xml" class="rss">
-                    <img src="/img/Index/rss.svg" alt="RSS">
-                    <span>Site Updates</span>
-                </a>
-                <a href="/feed.xml" class="rss">
-                    <img src="/img/Index/rss.svg" alt="RSS">
-                    <span>Blog Posts</span>
-                </a>
-            </div>
-        </section>
-
-    </div>
-
-</div>

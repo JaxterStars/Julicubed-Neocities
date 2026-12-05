@@ -1,5 +1,5 @@
 <!doctype html>
-<html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -20,7 +20,7 @@
 
 </head>
 </body>
-<div class="chatroom">
+<div class="chatroom" aria-hidden="true">
     <div class="chatroom-content">
         <div class="box-title chatroom-title">
             <span>CHATROOM</span>
@@ -34,54 +34,39 @@
     </div>
 </div>
 
-<div id="ocean"></div>
+<div id="ocean" aria-hidden="true"></div>
 
 <div class="wrap">
     <!-- Top Bar -->
-    <header class="box-title">
+    <header class="box-title" aria-hidden="true">
         <span>jaxterstars.neocities.org</span>
-        <div class="dots"></div>
     </header>
     <!-- Banner -->
     <header class="banner">
-        <video class="background-video" autoplay="" loop=""><source src="https://files.catbox.moe/b1o57w.webm" type="video/mp4">Your browser does not support the video tag.</video>
-            <span>Julicubed.</span>
-    <nav class="nav">
-        <a href="/">> Home</a>
-        <a href="/about/">> About</a>
-        <a href="/art/">> Art</a>
-        <a href="/mblog/">> mBlog</a>
-        <a href="/blog/">> Blog</a>
-        <a href="/guest-book/">> Guest</a>
-        <a href="/links/#personal">> Links</a>
-    </nav>
+        <video class="background-video" autoplay="" loop="" aria-hidden="true">
+            <source src="https://files.catbox.moe/b1o57w.webm" type="video/mp4">Your browser does not support the video
+            tag.
+        </video>
+        <span>Julicubed.</span>
+        <nav class="nav button">
+            <a href="/" role="button">Home</a>
+            <a href="/about/" role="button">About</a>
+            <a href="/art/" role="button">Art</a>
+            <a href="/mblog/" role="button">mBlog</a>
+            <a href="/blog/" role="button">Blog</a>
+            <a href="/guest-book/" role="button">Guest</a>
+            <a href="/links/#personal" role="button">Links</a>
+        </nav>
     </header>
-    <!-- Navigation -->
-    <div class="bar">
-    <div></div>
-    </div>
     <!-- Main Content -->
     <div class="content">
         {{ content | safe }}
     </div>
-    {# <footer class="bottom-bar">
-        {% set latestVer = collections.updates[collections.updates.length -1]%}
-        <span>est. 2023 | version {{ latestVer.data.version }} | <a href="/credits/">credits</a></span>
-        <span>
-            Theme:
-        <select id="themeSelector" onchange="changeTheme(this.value)">
-          <option>Select a theme</option>
-          <option value="default">default</option>
-          <option value="deltarune">deltarune</option>
-          <option value="2.0">2.0</option>
-        </select>
-        </span>
-    </footer> #}
 </div>
-<div class="footer">
-        {% set latestVer = collections.updates[collections.updates.length -1]%}
+<footer class="footer">
+    {% set latestVer = collections.updates[collections.updates.length -1]%}
     <span>Version {{ latestVer.data.version }}</span> <a href="/credits/">credits</a>
-</div>
+</footer>
 <audio id="mySound" style="display: none" preload="auto">
     <source src="https://files.catbox.moe/bc2t8s.mp3" type="audio/mpeg" />
 </audio>
@@ -105,21 +90,21 @@
 </script>
 
 <script>
-  function showSiteInfo(info) {
-    if (info.error) {
-      document.querySelector('[id^="nc-"]').textContent = info.error;
-      return;
+    function showSiteInfo(info) {
+        if (info.error) {
+            document.querySelector('[id^="nc-"]').textContent = info.error;
+            return;
+        }
+        function show(id, text) {
+            const el = document.getElementById(id);
+            if (el) el.textContent = text;
+        }
+        show("nc-last-updated", new Date(info.last_updated).toLocaleDateString());
+        show("nc-created", new Date(info.created_at).toLocaleDateString());
+        show("nc-views", info.views.toLocaleString());
+        show("nc-hits", info.hits.toLocaleString());
+        show("nc-tags", info.tags.join(", "));
     }
-    function show(id, text) {
-      const el = document.getElementById(id);
-      if (el) el.textContent = text;
-    }
-    show("nc-last-updated", new Date(info.last_updated).toLocaleDateString());
-    show("nc-created", new Date(info.created_at).toLocaleDateString());
-    show("nc-views", info.views.toLocaleString());
-    show("nc-hits", info.hits.toLocaleString());
-    show("nc-tags", info.tags.join(", "));
-  }
 </script>
 <script src="https://resrc.cock.institute/v1/neocities?site=jaxterstars&callback=showSiteInfo"></script>
 <script src="https://petrapixel.neocities.org/assets/js/upvote-widget.js?nocache=1"></script>

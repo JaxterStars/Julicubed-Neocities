@@ -7,6 +7,6 @@ artCategories: ["Splatoon","2026"]
 
 ---
 
-![ALT TEXT](/img/art/raider.jpg "TITLE")
+![A highly styalistic three tone render of a male octoling in a practical work suit sitting down and throwing a piece sign to the camera.](/img/art/raider.jpg "Raiders")
 
 First render with the raiders models.

@@ -7,6 +7,6 @@ artCategories: ["Splatoon","Gift","2026"]
 
 ---
 
-![ALT TEXT](/img/art/penelope.jpg "TITLE")
+![Penelope, a female inkling with the squid girl attire is sitting on top of an inkstrike whilst holding the control pad.](/img/art/penelope.jpg "Penelope")
 
 Penelope, the project for [project gamblitz](https://gamebanana.com/wips/57829)

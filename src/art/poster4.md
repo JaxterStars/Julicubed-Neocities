@@ -7,4 +7,4 @@ artCategories: ["Splatoon","2025"]
 
 ---
 
-![ALT TEXT](/img/art/poster4.jpg "TITLE")
+![Mock magazine poster of a male inkling in casual attire sitting on a train.](/img/art/poster4.jpg "Train")

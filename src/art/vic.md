@@ -7,6 +7,6 @@ artCategories: ["Splatoon","Gift","2026"]
 
 ---
 
-![ALT TEXT](/img/art/vic.jpg "TITLE")
+![Vic, a female inkling in a green casual punk outfit jumping in the air holding a splattershot in one hand and reaching out to the camera on the other.](/img/art/vic.jpg "Vicvillion")
 
 Gift art for [vic!](https://www.youtube.com/channel/UCZiUmtN66fJOWafnc8-qBIg)
