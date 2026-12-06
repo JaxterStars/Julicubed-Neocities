@@ -1,0 +1,72 @@
+
+
+body {
+    font-family: 'MS Gothic', sans-serif;
+    margin: 0;
+    background: #faf8f7;
+    position: relative;
+}
+
+h1,h2,h3,h4 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.mainbg {
+    position: absolute;
+    left: 0;
+}
+
+.main {
+    width: 80%;
+    float: right;
+    background-color: aqua;
+}
+
+.nav {
+    text-align: left;
+    list-style-type: square;
+    padding: 3px;
+}
+
+
+.nav a {
+    color: #f4780b;
+    width: 100%;
+    display: block;
+}
+
+.nav a:hover {
+    color: #faf8f7;
+}
+
+.topurl {
+    text-align: center;
+    width: 100%;
+    display: block;
+    margin: 2px;
+    font-weight: bolder;
+}
+
+.banner {
+    background: url("/img/Index/banner.png");
+    height: 80px;
+}
+
+.wrap {
+    width: 100%;
+    max-width: 1024px;
+    height: 100%;
+}
+
+.left {
+    width: 20%;
+    background-color: #151414;
+    float: left;
+    height: 100%;
+    color: #f4780b;
+}
+
+.left hr {
+    border-color:#f4780b;
+    color: #f4780b;
+}

@@ -46,6 +46,8 @@
 
 .webrings {
     width: 100%;
+    overflow: auto;
+    height: 250px;
 }
 
 .blog-entry {
